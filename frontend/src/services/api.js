@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost/chat-application/backend';
+const API_BASE_URL = 'http://localhost/chatapplication/backend';
 
 
 

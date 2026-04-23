@@ -1,6 +1,6 @@
 -- Create Database
-CREATE DATABASE IF NOT EXISTS realtime_chat;
-USE realtime_chat;
+CREATE DATABASE IF NOT EXISTS chatapplication;
+USE chatapplication;
 
 -- Users Table
 CREATE TABLE IF NOT EXISTS users (
